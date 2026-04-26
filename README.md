@@ -1,4 +1,5 @@
 🛡️ FirewallSenior
+
 Personal Network Security & Firewall Monitor
 Python Platform License Admin Version
 
