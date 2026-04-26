@@ -1,0 +1,23 @@
+# FirewallSenior - Enterprise Network Security Platform
+# Core dependencies for full functionality
+
+# Required - Network monitoring and system information
+psutil>=5.9.0
+
+# Optional but recommended - GUI enhancements
+Pillow>=10.0.0
+
+# Optional - For VirusTotal integration (if you added it)
+requests>=2.31.0
+
+# Optional - For encrypted storage of API keys (if you added it)
+cryptography>=41.0.0
+
+# Optional - For advanced packet capture (Windows)
+pydivert>=2.1.0
+
+# Optional - For drag-and-drop support in GUI
+tkinterdnd2>=0.3.0
+
+# Optional - For creating standalone executable
+pyinstaller>=6.0.0
